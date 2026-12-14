@@ -1,5 +1,10 @@
 # 自作Todoアプリ：Todee 操作マニュアル
 
+> **About this project / このプロジェクトについて**  
+> Personal learning project built in 2024 (Trello-style task manager with Next.js, Clerk, Prisma and Stripe).  
+> Dependencies were updated in Dec 2026 (Next.js 16, React 19, Clerk 6) to address known security vulnerabilities.  
+> 2024年に作成した学習用のTodoアプリです。2026年12月に、既知の脆弱性に対応するため依存パッケージを更新しました。
+
 ## 🚀 ログイン〜組織選択
 1. [https://todee-two.vercel.app](https://todee-two.vercel.app) にアクセス
 2. 新規登録: サインアップ (Sign up)

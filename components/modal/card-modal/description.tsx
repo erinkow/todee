@@ -1,4 +1,5 @@
-"use client";
+"use client"
+import type React from "react";
 
 import { toast } from "sonner";
 import { useQueryClient } from "@tanstack/react-query";
@@ -65,7 +66,7 @@ export const Description = ({
         }
     }
 
-    useOnClickOutside(formRef, disableEditing);
+    useOnClickOutside(formRef as React.RefObject<HTMLElement>, disableEditing);
     useEventListener('keydown', onKeyDown);
 
     const onsubmit = (formData: FormData) => {

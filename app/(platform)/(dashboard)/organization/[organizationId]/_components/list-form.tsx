@@ -1,4 +1,5 @@
-"use client";
+"use client"
+import type React from "react";
 import { toast } from "sonner";
 import { useParams, useRouter } from "next/navigation";
 import { ElementRef, useRef, useState } from "react";
@@ -50,7 +51,7 @@ export const ListForm = () => {
     };
 
     useEventListener('keydown', onKeyDown);
-    useOnClickOutside(formRef, disableEditing);
+    useOnClickOutside(formRef as React.RefObject<HTMLElement>, disableEditing);
 
     const onSubmit = (formData: FormData) => {
         const title = formData.get('title') as string;
