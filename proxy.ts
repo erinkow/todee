@@ -6,8 +6,8 @@ const isPublicRoute = createRouteMatcher(['/', '/sign-in(.*)', '/sign-up(.*)', '
 const isProtectedUserRoute = createRouteMatcher([ '/select-org' ])
 
 const isProtectedOrgRoute = createRouteMatcher([ '/organization/:id' ])
-export default clerkMiddleware((auth, req: NextRequest) => {
-  const { userId, sessionClaims, redirectToSignIn, orgId } = auth();
+export default clerkMiddleware(async (auth, req: NextRequest) => {
+  const { userId, redirectToSignIn } = await auth();
   
 
   //サインイン済み、組織選ページにアクセスしようとした場合

@@ -5,7 +5,7 @@ const DAY_IN_MS = 86_400_000;
 
 // Stripe有効期限が本日より1日後、つまり明日まで有効かどうかを判定する関数
 export const checkSubscription = async() => {
-    const { orgId } = auth();
+    const { orgId } = await auth();
 
     if(!orgId) {
         return false;

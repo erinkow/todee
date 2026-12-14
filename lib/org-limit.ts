@@ -4,7 +4,7 @@ import { MAX_FREE_BOARDS } from "@/constants/boards";
 
 // increase the used number of the board
 export const incrementAvailableCount = async() => {
-    const { orgId } = auth();
+    const { orgId } = await auth();
     if(!orgId) {
         throw new Error('Unauthorised');
     }
@@ -27,7 +27,7 @@ export const incrementAvailableCount = async() => {
 
 // decrease the used number of the board
 export const decreaseAvailableCount = async() => {
-    const { orgId } = auth();
+    const { orgId } = await auth();
     if(!orgId) {
         throw new Error('Unauthorised');
     }
@@ -50,7 +50,7 @@ export const decreaseAvailableCount = async() => {
 
 // boolean if there is still available number of the board
 export const hasAvailableCount = async() => {
-    const { orgId } = auth();
+    const { orgId } = await auth();
     if(!orgId) {
         throw new Error('Unauthorised');
     }
@@ -68,7 +68,7 @@ export const hasAvailableCount = async() => {
 
 // get current-used-number of the board
 export const getAvailableCount = async () => {
-    const { orgId } = auth();
+    const { orgId } = await auth();
     if(!orgId) {
         return 0;
     }

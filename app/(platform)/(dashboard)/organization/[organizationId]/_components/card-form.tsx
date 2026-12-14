@@ -1,4 +1,5 @@
-"use client";
+"use client"
+import type React from "react";
 
 import { toast } from "sonner";
 
@@ -47,7 +48,7 @@ export const CardForm = forwardRef<HTMLTextAreaElement, CardFormProps>(({
         }
     }
 
-    useOnClickOutside(formRef, disableEditing);
+    useOnClickOutside(formRef as React.RefObject<HTMLElement>, disableEditing);
     useEventListener('keydown', onKeyDown);
 
     const onTextareaKeyDown: KeyboardEventHandler<HTMLTextAreaElement> = (e) => {

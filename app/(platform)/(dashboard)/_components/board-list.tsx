@@ -12,7 +12,7 @@ import { getAvailableCount } from '@/lib/org-limit';
 import { checkSubscription } from '@/lib/subscription';
 
 export const BoardList = async () => {
-  const { orgId } = auth();
+  const { orgId } = await auth();
 
   console.log(orgId)
 
